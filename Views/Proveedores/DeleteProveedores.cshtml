@@ -1,0 +1,79 @@
+﻿@model Capa_Entidad.Proveedores
+
+@{
+    ViewBag.Title = "DeleteProveedores";
+}
+
+<h2>Eliminar Proveedor</h2>
+<div>
+
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.IdProveedor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.IdProveedor)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.NomProveedor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NomProveedor)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.NombreContacto)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NombreContacto)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.CargoContacto)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.CargoContacto)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Direccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Direccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.IdPais)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.IdPais)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Telefono)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Telefono)
+        </dd>
+
+    </dl>
+    <br />
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+        <div class="form-actions no-color">
+            <input type="submit" value="Eliminar" class="btn btn-outline-danger"
+                   onclick="return confirm('¿Seguro de Eliminar?')" /> |
+            @Html.ActionLink("Regresar", "IndexProveedor", null, new { @class = "btn btn-warning" })
+        </div>
+    }
+</div>
